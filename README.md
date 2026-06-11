@@ -8,12 +8,13 @@ This repository holds a jupyter notebook used for processing and visual analysis
 
 - Have conda or another environment manager for python installed. You will also need someway to view and run a jupyter notebook.
 - Install the following packages
-  - python > 3.10
+  - python=3.12
   - numpy
   - pandas
   - seaborn
   - jupyterlab
   - ipython
+  - openpyxl
 - Prepare excel file
   - this script expects the headers to differentiate between conditions and replicates
   - the condition name and replicate name are separated by a dash
